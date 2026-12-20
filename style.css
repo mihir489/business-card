@@ -1,0 +1,33 @@
+body {
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+.profile-img img {
+    width: 108px;
+    height: 144px;
+    border: 1px solid black;   
+}
+
+.card {
+    
+    background: #ddebf8;
+    border : 2px solid blueviolet;
+    width:400px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex: 0 0 400px;
+    justify-content: space-around;
+    text-align: center;
+    border-bottom: 5px solid #d8cefe;
+    color: #2b2839
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: bold;
+}
